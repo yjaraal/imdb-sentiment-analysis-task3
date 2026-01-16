@@ -1,0 +1,14 @@
+
+---
+
+#  requirements.txt
+
+```txt
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+wordcloud
+joblib
